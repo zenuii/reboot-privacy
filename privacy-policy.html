@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reboot — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0b0e13;
+    --surface: #131722;
+    --border: #232838;
+    --text: #e7ebf3;
+    --muted: #9aa4b8;
+    --accent: #6fe3b4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  h1 {
+    font-size: 28px;
+    margin-bottom: 4px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 19px;
+    margin-top: 40px;
+    margin-bottom: 12px;
+    color: var(--text);
+  }
+  p, li {
+    color: #cdd3e0;
+    font-size: 15.5px;
+  }
+  ul {
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 8px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 16px 0;
+  }
+  .accent {
+    color: var(--accent);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14.5px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    color: #cdd3e0;
+    vertical-align: top;
+  }
+  th {
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  a { color: var(--accent); }
+  .contact {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-top: 40px;
+  }
+  footer {
+    margin-top: 56px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: August 20, 2026</p>
+
+  <p>Reboot ("we," "our," "the app") is a personal recovery and sleep-tracking app. This policy explains what data we collect, how we use it, and the choices you have. We designed Reboot to collect as little as possible and to keep your health data under your control.</p>
+
+  <h2>1. Data we collect</h2>
+
+  <div class="card">
+    <strong class="accent">Account information</strong>
+    <p>If you create an account, we collect your email address to authenticate you and sync your settings. Account creation is optional — you can use Reboot as a guest with data stored only on your device.</p>
+  </div>
+
+  <div class="card">
+    <strong class="accent">Health and fitness data</strong>
+    <p>With your explicit permission, Reboot reads the following from Apple HealthKit (iOS) or Health Connect (Android):</p>
+    <ul>
+      <li>Sleep sessions and sleep stages (deep, REM, light, awake)</li>
+      <li>Heart rate variability (HRV)</li>
+      <li>Resting heart rate</li>
+    </ul>
+    <p>This access is <strong>read-only</strong> — Reboot never writes data back to HealthKit or Health Connect. You can revoke this permission at any time from your device's system settings, and Reboot will fall back to sample data or a disconnected state.</p>
+  </div>
+
+  <div class="card">
+    <strong class="accent">Usage and app data</strong>
+    <p>We store the recovery scores, reports, and preferences the app generates from your health data, so your history is available across sessions. If you create an account, this data may sync to our backend (Supabase); otherwise it stays only on your device.</p>
+  </div>
+
+  <div class="card">
+    <strong class="accent">Subscription and purchase data</strong>
+    <p>If you subscribe to Reboot Premium, our payment processor (Apple, Google, and RevenueCat) handles your payment details — we never see or store your card information. We only receive confirmation of your subscription status.</p>
+  </div>
+
+  <h2>2. How we use your data</h2>
+  <ul>
+    <li><strong>Computing your Recovery Score</strong> — done entirely on your device, using your own historical baselines.</li>
+    <li><strong>Generating AI energy reports</strong> — for Premium subscribers, a minimal summary of your recent metrics (numeric values only — no name, email, or other identifying information) is sent to our backend, which forwards it to Anthropic's Claude API to generate a short, personalized report. This request is not used to train Anthropic's models.</li>
+    <li><strong>Showing ads</strong> — free-tier and trial users may see ads served through Google AdMob. AdMob may use device identifiers to serve and measure ads; see Google's policy below.</li>
+    <li><strong>We do not sell your data</strong> to anyone, for any purpose.</li>
+  </ul>
+
+  <h2>3. Third-party services we use</h2>
+  <table>
+    <tr><th>Service</th><th>Purpose</th><th>What it receives</th></tr>
+    <tr><td>Supabase</td><td>Authentication &amp; data sync</td><td>Email, app data (if signed in)</td></tr>
+    <tr><td>Anthropic (Claude API)</td><td>Generating AI energy reports</td><td>Anonymized numeric health metrics only</td></tr>
+    <tr><td>RevenueCat</td><td>Subscription management</td><td>Purchase/entitlement status</td></tr>
+    <tr><td>Google AdMob</td><td>Advertising (free tier)</td><td>Device/ad identifiers, per Google's policies</td></tr>
+    <tr><td>Apple HealthKit / Health Connect</td><td>Reading health data on-device</td><td>N/A — data stays on your device unless you're signed in</td></tr>
+  </table>
+  <p>Each provider processes data under its own privacy policy: <a href="https://supabase.com/privacy" target="_blank">Supabase</a>, <a href="https://www.anthropic.com/legal/privacy" target="_blank">Anthropic</a>, <a href="https://www.revenuecat.com/privacy/" target="_blank">RevenueCat</a>, <a href="https://policies.google.com/privacy" target="_blank">Google</a>.</p>
+
+  <h2>4. Your choices</h2>
+  <ul>
+    <li><strong>Use without an account.</strong> Reboot works as a guest with data stored only on your device.</li>
+    <li><strong>Revoke health access</strong> anytime via your device's Settings app.</li>
+    <li><strong>Delete your data</strong> anytime from Settings → Reset local data, or by deleting your account, which removes your synced data from our servers.</li>
+    <li><strong>Export or ask questions</strong> about your data by contacting us (below).</li>
+  </ul>
+
+  <h2>5. Data retention</h2>
+  <p>We retain account and synced app data for as long as your account is active. If you delete your account, associated data is removed from our active systems within 30 days, except where retention is required by law.</p>
+
+  <h2>6. Children's privacy</h2>
+  <p>Reboot is not directed at children under 13 (or the minimum age required by your country), and we do not knowingly collect data from them.</p>
+
+  <h2>7. Security</h2>
+  <p>We use industry-standard measures — encrypted connections, access-controlled databases, and read-only health permissions — to protect your data. No system is perfectly secure, and we encourage you to use a strong, unique password for your account.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>We may update this policy as the app evolves. Material changes will be reflected by updating the "Last updated" date above.</p>
+
+  <div class="contact">
+    <strong>Contact us</strong>
+    <p style="margin-bottom:0;">Questions about this policy or your data? Email us at <a href="mailto:tahaberkaybor@gmail.com">tahaberkaybor@gmail.com</a>.</p>
+  </div>
+
+  <footer>© 2026 Reboot. All rights reserved.</footer>
+
+</div>
+</body>
+</html>
